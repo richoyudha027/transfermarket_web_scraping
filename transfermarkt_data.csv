@@ -1,0 +1,501 @@
+Rank,Name,Age,Nationality,Club,Market Value
+1,Lamine Yamal,18,Spain,FC Barcelona,200.00
+2,Erling Haaland,25,Norway,Manchester City,200.00
+3,Kylian Mbappé,27,France,Real Madrid,200.00
+4,Jude Bellingham,22,England,Real Madrid,160.00
+5,Vinicius Junior,25,Brazil,Real Madrid,150.00
+6,Pedri,23,Spain,FC Barcelona,140.00
+7,Jamal Musiala,22,Germany,Bayern Munich,130.00
+8,Michael Olise,24,France,Bayern Munich,130.00
+9,Bukayo Saka,24,England,Arsenal FC,130.00
+10,Cole Palmer,23,England,Chelsea FC,120.00
+11,Federico Valverde,27,Uruguay,Real Madrid,120.00
+12,Declan Rice,27,England,Arsenal FC,120.00
+13,Alexander Isak,26,Sweden,Liverpool FC,120.00
+14,Moisés Caicedo,24,Ecuador,Chelsea FC,110.00
+15,João Neves,21,Portugal,Paris Saint-Germain,110.00
+16,Florian Wirtz,22,Germany,Liverpool FC,110.00
+17,Vitinha,25,Portugal,Paris Saint-Germain,110.00
+18,Julián Alvarez,26,Argentina,Atlético de Madrid,100.00
+19,Ousmane Dembélé,28,France,Paris Saint-Germain,100.00
+20,Désiré Doué,20,France,Paris Saint-Germain,90.00
+21,Arda Güler,20,Türkiye,Real Madrid,90.00
+22,Khvicha Kvaratskhelia,24,Georgia,Paris Saint-Germain,90.00
+23,William Saliba,24,France,Arsenal FC,90.00
+24,Ryan Gravenberch,23,Netherlands,Liverpool FC,90.00
+25,Hugo Ekitiké,23,France,Liverpool FC,85.00
+26,Enzo Fernández,25,Argentina,Chelsea FC,85.00
+27,Alexis Mac Allister,27,Argentina,Liverpool FC,85.00
+28,Dominik Szoboszlai,25,Hungary,Liverpool FC,85.00
+29,Lautaro Martínez,28,Argentina,Inter Milan,85.00
+30,Estêvão,18,Brazil,Chelsea FC,80.00
+31,Pau Cubarsí,19,Spain,FC Barcelona,80.00
+32,Raphinha,29,Brazil,FC Barcelona,80.00
+33,Phil Foden,25,England,Manchester City,80.00
+34,Achraf Hakimi,27,Morocco,Paris Saint-Germain,80.00
+35,Alessandro Bastoni,26,Italy,Inter Milan,80.00
+36,Kenan Yıldız,20,Türkiye,Juventus FC,75.00
+37,Nuno Mendes,23,Portugal,Paris Saint-Germain,75.00
+38,Bruno Guimarães,28,Brazil,Newcastle United,75.00
+39,Gabriel Magalhães,28,Brazil,Arsenal FC,75.00
+40,Martín Zubimendi,27,Spain,Arsenal FC,75.00
+41,Aurélien Tchouaméni,26,France,Real Madrid,75.00
+42,Bryan Mbeumo,26,Cameroon,Manchester United,75.00
+43,Victor Osimhen,27,Nigeria,Galatasaray,75.00
+44,Sandro Tonali,25,Italy,Newcastle United,75.00
+45,Rodri,29,Spain,Manchester City,75.00
+46,Martin Ødegaard,27,Norway,Arsenal FC,75.00
+47,Dean Huijsen,20,Spain,Real Madrid,70.00
+48,Bradley Barcola,23,France,Paris Saint-Germain,70.00
+49,Willian Pacho,24,Ecuador,Paris Saint-Germain,70.00
+50,Fermín López,22,Spain,FC Barcelona,70.00
+51,Matheus Cunha,26,Brazil,Manchester United,70.00
+52,Morgan Rogers,23,England,Aston Villa,70.00
+53,Luis Díaz,29,Colombia,Bayern Munich,70.00
+54,Josko Gvardiol,24,Croatia,Manchester City,70.00
+55,Nick Woltemade,23,Germany,Newcastle United,70.00
+56,Cody Gakpo,26,Netherlands,Liverpool FC,70.00
+57,Jurriën Timber,24,Netherlands,Arsenal FC,70.00
+58,Rafael Leão,26,Portugal,AC Milan,70.00
+59,Dayot Upamecano,27,France,Bayern Munich,70.00
+60,Viktor Gyökeres,27,Sweden,Arsenal FC,70.00
+61,Trent Alexander-Arnold,27,England,Real Madrid,70.00
+62,Nico Paz,21,Argentina,Como 1907,65.00
+63,Aleksandar Pavlovic,21,Germany,Bayern Munich,65.00
+64,João Pedro,24,Brazil,Chelsea FC,65.00
+65,Antoine Semenyo,26,Ghana,AFC Bournemouth,65.00
+66,Micky van de Ven,24,Netherlands,Tottenham Hotspur,65.00
+67,Jérémy Doku,23,Belgium,Manchester City,65.00
+68,Eberechi Eze,27,England,Arsenal FC,65.00
+69,Tijjani Reijnders,27,Netherlands,Manchester City,65.00
+70,Omar Marmoush,27,Egypt,Manchester City,65.00
+71,Morgan Gibbs-White,26,England,Nottingham Forest,65.00
+72,Jules Koundé,27,France,FC Barcelona,65.00
+73,Harry Kane,32,England,Bayern Munich,65.00
+74,Lennart Karl,17,Germany,Bayern Munich,60.00
+75,Carlos Baleba,22,Cameroon,Brighton & Hove Albion,60.00
+76,Álvaro Carreras,22,Spain,Real Madrid,60.00
+77,Pablo Barrios,22,Spain,Atlético de Madrid,60.00
+78,Adam Wharton,22,England,Crystal Palace,60.00
+79,Nico Williams,23,Spain,Athletic Bilbao,60.00
+80,Alejandro Balde,22,Spain,FC Barcelona,60.00
+81,Benjamin Sesko,22,Slovenia,Manchester United,60.00
+82,Elliot Anderson,23,England,Nottingham Forest,60.00
+83,Xavi Simons,22,Netherlands,Tottenham Hotspur,60.00
+84,Anthony Gordon,24,England,Newcastle United,60.00
+85,Karim Adeyemi,24,Germany,Borussia Dortmund,60.00
+86,Pedro Neto,25,Portugal,Chelsea FC,60.00
+87,Rodrygo,25,Brazil,Real Madrid,60.00
+88,Cristian Romero,27,Argentina,Tottenham Hotspur,60.00
+89,Marcus Thuram,28,France,Inter Milan,60.00
+90,Christian Pulisic,27,United States,AC Milan,60.00
+91,Dani Olmo,27,Spain,FC Barcelona,60.00
+92,Rúben Dias,28,Portugal,Manchester City,60.00
+93,Nicolò Barella,29,Italy,Inter Milan,60.00
+94,Murillo,23,Brazil,Nottingham Forest,55.00
+95,Leny Yoro,20,France,Manchester United,55.00
+96,Álex Baena,24,Spain,Atlético de Madrid,55.00
+97,Mohammed Kudus,25,Ghana,Tottenham Hotspur,55.00
+98,Marc Guéhi,25,England,Crystal Palace,55.00
+99,Nico Schlotterbeck,26,Germany,Borussia Dortmund,55.00
+100,Kai Havertz,26,Germany,Arsenal FC,55.00
+101,Franco Mastantuono,18,Argentina,Real Madrid,50.00
+102,Samu Aghehowa,21,Spain,FC Porto,50.00
+103,Warren Zaïre-Emery,19,France,Paris Saint-Germain,50.00
+104,Piero Hincapié,24,Ecuador,Arsenal FC,50.00
+105,Ilya Zabarnyi,23,Ukraine,Paris Saint-Germain,50.00
+106,Eduardo Camavinga,23,France,Real Madrid,50.00
+107,Manu Koné,24,France,AS Roma,50.00
+108,Levi Colwill,22,England,Chelsea FC,50.00
+109,Rayan Cherki,22,France,Manchester City,50.00
+110,Anthony Elanga,23,Sweden,Newcastle United,50.00
+111,Amad Diallo,23,Cote d'Ivoire,Manchester United,50.00
+112,Mason Greenwood,24,England,Olympique Marseille,50.00
+113,Noni Madueke,23,England,Arsenal FC,50.00
+114,Riccardo Calafiori,23,Italy,Arsenal FC,50.00
+115,Reece James,26,England,Chelsea FC,50.00
+116,Morten Hjulmand,26,Denmark,Sporting CP,50.00
+117,Alphonso Davies,25,Canada,Bayern Munich,50.00
+118,Ferran Torres,25,Spain,FC Barcelona,50.00
+119,Ibrahima Konaté,26,France,Liverpool FC,50.00
+120,Marc Cucurella,27,Spain,Chelsea FC,50.00
+121,Federico Dimarco,28,Italy,Inter Milan,50.00
+122,Yan Diomande,19,Cote d'Ivoire,RB Leipzig,45.00
+123,Geovany Quenda,18,Portugal,Sporting CP,45.00
+124,Ousmane Diomande,22,Cote d'Ivoire,Sporting CP,45.00
+125,Can Uzun,20,Türkiye,Eintracht Frankfurt,45.00
+126,Alejandro Garnacho,21,Argentina,Chelsea FC,45.00
+127,Nicolas Jackson,24,Senegal,Bayern Munich,45.00
+128,Maghnes Akliouche,23,France,AS Monaco,45.00
+129,Savinho,21,Brazil,Manchester City,45.00
+130,Jarrad Branthwaite,23,England,Everton FC,45.00
+131,Gabriel Martinelli,24,Brazil,Arsenal FC,45.00
+132,Iliman Ndiaye,25,Senegal,Everton FC,45.00
+133,Castello Lukeba,23,France,RB Leipzig,45.00
+134,Rasmus Højlund,23,Denmark,SSC Napoli,45.00
+135,Gonçalo Inácio,24,Portugal,Sporting CP,45.00
+136,Nico González,24,Spain,Manchester City,45.00
+137,Angelo Stiller,24,Germany,VfB Stuttgart,45.00
+138,Dejan Kulusevski,25,Sweden,Tottenham Hotspur,45.00
+139,Felix Nmecha,25,Germany,Borussia Dortmund,45.00
+140,Alessandro Buongiorno,26,Italy,SSC Napoli,45.00
+141,Moise Kean,25,Italy,ACF Fiorentina,45.00
+142,Frenkie de Jong,28,Netherlands,FC Barcelona,45.00
+143,Scott McTominay,29,Scotland,SSC Napoli,45.00
+144,Gianluigi Donnarumma,26,Italy,Manchester City,45.00
+145,Amadou Onana,24,Belgium,Aston Villa,42.00
+146,Said El Mala,19,Germany,1.FC Köln,40.00
+147,Ayyoub Bouaddi,18,France,LOSC Lille,40.00
+148,Yankuba Minteh,21,The Gambia,Brighton & Hove Albion,40.00
+149,Rodrigo Mora,18,Portugal,FC Porto,40.00
+150,Hugo Larsson,21,Sweden,Eintracht Frankfurt,40.00
+151,Senny Mayulu,19,France,Paris Saint-Germain,40.00
+152,Luka Vuskovic,18,Croatia,Hamburger SV,40.00
+153,Myles Lewis-Skelly,19,England,Arsenal FC,40.00
+154,Ethan Nwaneri,18,England,Olympique Marseille,40.00
+155,Lucas Bergvall,20,Sweden,Tottenham Hotspur,40.00
+156,Tom Bischof,20,Germany,Bayern Munich,40.00
+157,Kobbie Mainoo,20,England,Manchester United,40.00
+158,Andrey Santos,21,Brazil,Chelsea FC,40.00
+159,Nico O'Reilly,20,England,Manchester City,40.00
+160,Giuliano Simeone,23,Argentina,Atlético de Madrid,40.00
+161,João Gomes,24,Brazil,Wolverhampton Wanderers,40.00
+162,Milos Kerkez,22,Hungary,Liverpool FC,40.00
+163,Evanilson,26,Brazil,AFC Bournemouth,40.00
+164,Jamie Gittens,21,England,Chelsea FC,40.00
+165,Gavi,21,Spain,FC Barcelona,40.00
+166,Jarell Quansah,23,England,Bayer 04 Leverkusen,40.00
+167,Éderson,26,Brazil,Atalanta BC,40.00
+168,Rayan Aït-Nouri,24,Algeria,Manchester City,40.00
+169,Oihan Sancet,25,Spain,Athletic Bilbao,40.00
+170,Destiny Udogie,23,Italy,Tottenham Hotspur,40.00
+171,Mateo Retegui,26,Italy,Al-Qadsiah FC,40.00
+172,Pedro Porro,26,Spain,Tottenham Hotspur,40.00
+173,Malick Thiaw,24,Germany,Newcastle United,40.00
+174,Tino Livramento,23,England,Newcastle United,40.00
+175,Khéphren Thuram,24,France,Juventus FC,40.00
+176,Curtis Jones,25,England,Liverpool FC,40.00
+177,Jørgen Strand Larsen,26,Norway,Wolverhampton Wanderers,40.00
+178,Jean-Philippe Mateta,28,France,Crystal Palace,40.00
+179,Boubacar Kamara,26,France,Aston Villa,40.00
+180,Loïs Openda,25,Belgium,Juventus FC,40.00
+181,Dan Ndoye,25,Switzerland,Nottingham Forest,40.00
+182,Diogo Costa,26,Portugal,FC Porto,40.00
+183,Fabián Ruiz,29,Spain,Paris Saint-Germain,40.00
+184,Matthijs de Ligt,26,Netherlands,Manchester United,40.00
+185,Serhou Guirassy,29,Guinea,Borussia Dortmund,40.00
+186,Marcus Rashford,28,England,FC Barcelona,40.00
+187,Gregor Kobel,28,Switzerland,Borussia Dortmund,40.00
+188,Bruno Fernandes,31,Portugal,Manchester United,40.00
+189,Joshua Kimmich,30,Germany,Bayern Munich,40.00
+190,Matheus Nunes,27,Portugal,Manchester City,38.00
+191,Jeremie Frimpong,25,Netherlands,Liverpool FC,38.00
+192,Wesley,22,Brazil,AS Roma,35.00
+193,Vitor Roque,20,Brazil,Sociedade Esportiva Palmeiras,35.00
+194,Pio Esposito,20,Italy,Inter Milan,35.00
+195,Archie Gray,19,England,Tottenham Hotspur,35.00
+196,Jorrel Hato,19,Netherlands,Chelsea FC,35.00
+197,Santiago Castro,21,Argentina,Bologna FC 1909,35.00
+198,Ange-Yoan Bonny,22,France,Inter Milan,35.00
+199,Dango Ouattara,23,Burkina Faso,Brentford FC,35.00
+200,Abdukodir Khusanov,21,Uzbekistan,Manchester City,35.00
+201,Igor Thiago,24,Brazil,Brentford FC,35.00
+202,Rico Lewis,21,England,Manchester City,35.00
+203,Nathaniel Brown,22,Germany,Eintracht Frankfurt,35.00
+204,Matías Soulé,22,Argentina,AS Roma,35.00
+205,Igor Paixão,25,Brazil,Olympique Marseille,35.00
+206,Cristhian Mosquera,21,Spain,Arsenal FC,35.00
+207,Malo Gusto,22,France,Chelsea FC,35.00
+208,Liam Delap,22,England,Chelsea FC,35.00
+209,Jan Paul van Hecke,25,Netherlands,Brighton & Hove Albion,35.00
+210,Pape Matar Sarr,23,Senegal,Tottenham Hotspur,35.00
+211,Yéremy Pino,23,Spain,Crystal Palace,35.00
+212,Bart Verbruggen,23,Netherlands,Brighton & Hove Albion,35.00
+213,Edmond Tapsoba,27,Burkina Faso,Bayer 04 Leverkusen,35.00
+214,Gonçalo Ramos,24,Portugal,Paris Saint-Germain,35.00
+215,Darwin Núñez,26,Uruguay,Al-Hilal SFC,35.00
+216,Jonathan David,26,Canada,Juventus FC,35.00
+217,Bremer,28,Brazil,Juventus FC,35.00
+218,Jacob Ramsey,24,England,Newcastle United,35.00
+219,Conor Gallagher,26,England,Tottenham Hotspur,35.00
+220,Lisandro Martínez,28,Argentina,Manchester United,35.00
+221,Kevin Schade,24,Germany,Brentford FC,35.00
+222,Brennan Johnson,24,Wales,Crystal Palace,35.00
+223,Nathan Collins,24,Ireland,Brentford FC,35.00
+224,Malik Tillman,23,United States,Bayer 04 Leverkusen,35.00
+225,Bafodé Diakité,25,France,AFC Bournemouth,35.00
+226,Lucas Chevalier,24,France,Paris Saint-Germain,35.00
+227,Lucas Paquetá,28,Brazil,West Ham United,35.00
+228,Yann Bisseck,25,Germany,Inter Milan,35.00
+229,Charles De Ketelaere,24,Belgium,Atalanta BC,35.00
+230,Maxence Lacroix,25,France,Crystal Palace,35.00
+231,Ezri Konsa,28,England,Aston Villa,35.00
+232,Francisco Trincão,26,Portugal,Sporting CP,35.00
+233,Ismaïla Sarr,27,Senegal,Crystal Palace,35.00
+234,Ademola Lookman,28,Nigeria,Atalanta BC,35.00
+235,Yoane Wissa,29,DR Congo,Newcastle United,35.00
+236,Sven Botman,26,Netherlands,Newcastle United,35.00
+237,Dušan Vlahović,26,Serbia,Juventus FC,35.00
+238,Trevoh Chalobah,26,England,Chelsea FC,35.00
+239,Mile Svilar,26,Serbia,AS Roma,35.00
+240,Jonathan Burkardt,25,Germany,Eintracht Frankfurt,35.00
+241,Vangelis Pavlidis,27,Greece,SL Benfica,35.00
+242,Jarrod Bowen,29,England,West Ham United,35.00
+243,Brahim Díaz,26,Morocco,Real Madrid,35.00
+244,David Raya,30,Spain,Arsenal FC,35.00
+245,Dominic Solanke,28,England,Tottenham Hotspur,35.00
+246,Youri Tielemans,28,Belgium,Aston Villa,35.00
+247,Antonio Nusa,20,Norway,RB Leipzig,32.00
+248,Mateus Fernandes,21,Portugal,West Ham United,32.00
+249,Habib Diarra,22,Senegal,Sunderland AFC,32.00
+250,Alan Varela,24,Argentina,FC Porto,32.00
+251,Mohamed Amoura,25,Algeria,VfL Wolfsburg,32.00
+252,Ismael Saibari,25,Morocco,PSV Eindhoven,32.00
+253,Lewis Hall,21,England,Newcastle United,32.00
+254,Bilal El Khannouss,21,Morocco,VfB Stuttgart,32.00
+255,Jhon Durán,22,Colombia,Fenerbahce,32.00
+256,Ardon Jashari,23,Switzerland,AC Milan,32.00
+257,Dilane Bakwa,23,France,Nottingham Forest,32.00
+258,Georginio Rutter,23,France,Brighton & Hove Albion,32.00
+259,Djed Spence,25,England,Tottenham Hotspur,32.00
+260,Josip Stanisic,25,Croatia,Bayern Munich,32.00
+261,Harvey Barnes,28,England,Newcastle United,32.00
+262,Mason Mount,27,England,Manchester United,32.00
+263,Christopher Nkunku,28,France,AC Milan,32.00
+264,Justin Kluivert,26,Netherlands,AFC Bournemouth,32.00
+265,Konrad Laimer,28,Austria,Bayern Munich,32.00
+266,Jesús Rodríguez,20,Spain,Como 1907,30.00
+267,Assane Diao,20,Senegal,Como 1907,30.00
+268,Vitor Reis,20,Brazil,Girona FC,30.00
+269,Rômulo,23,Brazil,RB Leipzig,30.00
+270,Mikel Jauregizar,22,Spain,Athletic Bilbao,30.00
+271,Thierno Barry,23,France,Everton FC,30.00
+272,Raúl Asencio,22,Spain,Real Madrid,30.00
+273,Johan Manzambi,20,Switzerland,SC Freiburg,30.00
+274,Victor Froholdt,19,Denmark,FC Porto,30.00
+275,Patrick Dorgu,21,Denmark,Manchester United,30.00
+276,Lamine Camara,22,Senegal,AS Monaco,30.00
+277,Kevin,23,Brazil,Fulham FC,30.00
+278,Tyler Dibling,19,England,Everton FC,30.00
+279,Alex Scott,22,England,AFC Bournemouth,30.00
+280,Mathys Tel,20,France,Tottenham Hotspur,30.00
+281,Malick Fofana,20,Belgium,Olympique Lyon,30.00
+282,Omari Hutchinson,22,England,Nottingham Forest,30.00
+283,Alberto Moleiro,22,Spain,Villarreal CF,30.00
+284,Petar Sučić,22,Croatia,Inter Milan,30.00
+285,Yasin Ayari,22,Sweden,Brighton & Hove Albion,30.00
+286,António Silva,22,Portugal,SL Benfica,30.00
+287,Roméo Lavia,22,Belgium,Chelsea FC,30.00
+288,Conor Bradley,22,Northern Ireland,Liverpool FC,30.00
+289,Georgiy Sudakov,23,Ukraine,SL Benfica,30.00
+290,Mario Gila,25,Spain,SS Lazio,30.00
+291,Antony,25,Brazil,Real Betis Balompié,30.00
+292,Maximilian Beier,23,Germany,Borussia Dortmund,30.00
+293,Harvey Elliott,22,England,Aston Villa,30.00
+294,Joan García,24,Spain,FC Barcelona,30.00
+295,Zeno Debast,22,Belgium,Sporting CP,30.00
+296,Mikkel Damsgaard,25,Denmark,Brentford FC,30.00
+297,Fisnik Asllani,23,Kosovo,TSG 1899 Hoffenheim,30.00
+298,Dani Vivian,26,Spain,Athletic Bilbao,30.00
+299,Kaoru Mitoma,28,Japan,Brighton & Hove Albion,30.00
+300,Francisco Conceição,23,Portugal,Juventus FC,30.00
+301,Manuel Ugarte,24,Uruguay,Manchester United,30.00
+302,Eric García,25,Spain,FC Barcelona,30.00
+303,Andrea Cambiaso,25,Italy,Juventus FC,30.00
+304,Christos Tzolis,24,Greece,Club Brugge KV,30.00
+305,Pedro Gonçalves,27,Portugal,Sporting CP,30.00
+306,Nikola Milenković,28,Serbia,Nottingham Forest,30.00
+307,Takefusa Kubo,24,Japan,Real Sociedad,30.00
+308,Dávid Hancko,28,Slovakia,Atlético de Madrid,30.00
+309,Exequiel Palacios,27,Argentina,Bayer 04 Leverkusen,30.00
+310,Éder Militão,28,Brazil,Real Madrid,30.00
+311,Callum Hudson-Odoi,25,England,Nottingham Forest,30.00
+312,Evan Ndicka,26,Cote d'Ivoire,AS Roma,30.00
+313,Robin Le Normand,29,Spain,Atlético de Madrid,30.00
+314,Antonee Robinson,28,United States,Fulham FC,30.00
+315,Mikel Merino,29,Spain,Arsenal FC,30.00
+316,Ben White,28,England,Arsenal FC,30.00
+317,Joelinton,29,Brazil,Newcastle United,30.00
+318,Ollie Watkins,30,England,Aston Villa,30.00
+319,James Maddison,29,England,Tottenham Hotspur,30.00
+320,Guglielmo Vicario,29,Italy,Tottenham Hotspur,30.00
+321,Jonathan Tah,29,Germany,Bayern Munich,30.00
+322,Marquinhos,31,Brazil,Paris Saint-Germain,30.00
+323,Mohamed Salah,33,Egypt,Liverpool FC,30.00
+324,El Hadji Malick Diouf,21,Senegal,West Ham United,28.00
+325,Konstantinos Karetsas,18,Greece,KRC Genk,28.00
+326,Arthur Vermeeren,21,Belgium,Olympique Marseille,28.00
+327,Assan Ouédraogo,19,Germany,RB Leipzig,28.00
+328,Joel Ordóñez,21,Ecuador,Club Brugge KV,28.00
+329,André,24,Brazil,Wolverhampton Wanderers,28.00
+330,Loïc Badé,25,France,Bayer 04 Leverkusen,28.00
+331,Georges Mikautadze,25,Georgia,Villarreal CF,28.00
+332,Brajan Gruda,21,Germany,Brighton & Hove Albion,28.00
+333,Wilfried Singo,25,Cote d'Ivoire,Galatasaray,28.00
+334,Pierre Kalulu,25,France,Juventus FC,28.00
+335,Strahinja Pavlović,24,Serbia,AC Milan,28.00
+336,Youssouf Fofana,27,France,AC Milan,28.00
+337,Enzo Millot,23,France,Al-Ahli SFC,28.00
+338,Emmanuel Emegha,23,Netherlands,RC Strasbourg Alsace,28.00
+339,Sepp van den Berg,24,Netherlands,Brentford FC,28.00
+340,Anatoliy Trubin,24,Ukraine,SL Benfica,28.00
+341,Nicolò Rovella,24,Italy,SS Lazio,28.00
+342,Fábio Silva,23,Portugal,Borussia Dortmund,28.00
+343,Tomás Araújo,23,Portugal,SL Benfica,28.00
+344,Giorgi Mamardashvili,25,Georgia,Liverpool FC,28.00
+345,Evann Guessand,24,Cote d'Ivoire,Aston Villa,28.00
+346,Wesley Fofana,25,France,Chelsea FC,28.00
+347,Kiernan Dewsbury-Hall,27,England,Everton FC,28.00
+348,David Neres,28,Brazil,SSC Napoli,28.00
+349,Mattéo Guendouzi,26,France,SS Lazio,28.00
+350,Djordje Petrovic,26,Serbia,AFC Bournemouth,28.00
+351,Calvin Bassey,26,Nigeria,Fulham FC,28.00
+352,Sam Beukema,27,Netherlands,SSC Napoli,28.00
+353,Amine Gouiri,25,Algeria,Olympique Marseille,28.00
+354,Moussa Diaby,26,France,Al-Ittihad Club,28.00
+355,Davide Frattesi,26,Italy,Inter Milan,28.00
+356,Richarlison,28,Brazil,Tottenham Hotspur,28.00
+357,Ferdi Kadıoğlu,26,Türkiye,Brighton & Hove Albion,28.00
+358,Teun Koopmeiners,27,Netherlands,Juventus FC,28.00
+359,Diogo Dalot,26,Portugal,Manchester United,28.00
+360,Theo Hernández,28,France,Al-Hilal SFC,28.00
+361,Dean Henderson,28,England,Crystal Palace,28.00
+362,Michael Kayode,21,Italy,Brentford FC,27.00
+363,Daniel Muñoz,29,Colombia,Crystal Palace,27.00
+364,Jakub Kiwior,25,Poland,FC Porto,27.00
+365,Joey Veerman,27,Netherlands,PSV Eindhoven,27.00
+366,Rodrigo Bentancur,28,Uruguay,Tottenham Hotspur,27.00
+367,Bernardo Silva,31,Portugal,Manchester City,27.00
+368,Carlos Augusto,27,Brazil,Inter Milan,26.00
+369,Ibrahim Mbaye,18,Senegal,Paris Saint-Germain,25.00
+370,Giovanni Leoni,19,Italy,Liverpool FC,25.00
+371,Honest Ahanor,17,Nigeria,Atalanta BC,25.00
+372,Bazoumana Touré,19,Cote d'Ivoire,TSG 1899 Hoffenheim,25.00
+373,Joaquín Panichelli,23,Argentina,RC Strasbourg Alsace,25.00
+374,Charalampos Kostoulas,18,Greece,Brighton & Hove Albion,25.00
+375,Rayan,19,Brazil,AFC Bournemouth,25.00
+376,Givairo Read,19,Netherlands,Feyenoord Rotterdam,25.00
+377,Diego Gómez,22,Paraguay,Brighton & Hove Albion,25.00
+378,Endrick,19,Brazil,Olympique Lyon,25.00
+379,Christos Mouzakitis,19,Greece,Olympiacos Piraeus,25.00
+380,Chris Rigg,18,England,Sunderland AFC,25.00
+381,Jean-Mattéo Bahoya,20,France,Eintracht Frankfurt,25.00
+382,Finn Jeltsch,19,Germany,VfB Stuttgart,25.00
+383,Mamadou Sarr,20,Senegal,RC Strasbourg Alsace,25.00
+384,Ibrahim Maza,20,Algeria,Bayer 04 Leverkusen,25.00
+385,Marco Palestra,20,Italy,Cagliari Calcio,25.00
+386,Valentín Barco,21,Argentina,RC Strasbourg Alsace,25.00
+387,Maxime Estève,23,France,Burnley FC,25.00
+388,Javi Guerra,22,Spain,Valencia CF,25.00
+389,Renato Veiga,22,Portugal,Villarreal CF,25.00
+390,Jobe Bellingham,20,England,Borussia Dortmund,25.00
+391,Rodrigo Muniz,24,Brazil,Fulham FC,25.00
+392,Tyrick Mitchell,26,England,Crystal Palace,25.00
+393,Noah Sadiki,21,DR Congo,Sunderland AFC,25.00
+394,Aleksey Batrakov,20,Russia,Lokomotiv Moscow,25.00
+395,Yegor Yarmolyuk,21,Ukraine,Brentford FC,25.00
+396,Lesley Ugochukwu,21,France,Burnley FC,25.00
+397,Konstantinos Koulierakis,22,Greece,VfL Wolfsburg,25.00
+398,Máximo Perrone,23,Argentina,Como 1907,25.00
+399,Equi Fernández,23,Argentina,Bayer 04 Leverkusen,25.00
+400,Oscar Bobb,22,Norway,Fulham FC,25.00
+401,Carney Chukwuemeka,22,England,Borussia Dortmund,25.00
+402,Evan Ferguson,21,Ireland,AS Roma,25.00
+403,Kaishu Sano,25,Japan,1.FSV Mainz 05,25.00
+404,Marc Casadó,22,Spain,FC Barcelona,25.00
+405,Yeremay Hernández,23,Spain,Deportivo de La Coruña,25.00
+406,Toti,27,Portugal,Wolverhampton Wanderers,25.00
+407,Arnaud Kalimuendo,24,France,Nottingham Forest,25.00
+408,Chris Richards,25,United States,Crystal Palace,25.00
+409,Lorenzo Lucca,25,Italy,SSC Napoli,25.00
+410,Giorgio Scalvini,22,Italy,Atalanta BC,25.00
+411,James Trafford,23,England,Manchester City,25.00
+412,Johan Bakayoko,22,Belgium,RB Leipzig,25.00
+413,Kang-in Lee,24,"Korea, South",Paris Saint-Germain,25.00
+414,Hayden Hackney,23,England,Middlesbrough FC,25.00
+415,Taty Castellanos,27,Argentina,West Ham United,25.00
+416,Jamie Leweling,24,Germany,VfB Stuttgart,25.00
+417,Eduard Spertsyan,25,Armenia,FC Krasnodar,25.00
+418,James Garner,24,England,Everton FC,25.00
+419,Senne Lammens,23,Belgium,Manchester United,25.00
+420,Neco Williams,24,Wales,Nottingham Forest,25.00
+421,Min-jae Kim,29,"Korea, South",Bayern Munich,25.00
+422,Isak Hien,27,Sweden,Atalanta BC,25.00
+423,Randal Kolo Muani,27,France,Tottenham Hotspur,25.00
+424,Ian Maatsen,23,Netherlands,Aston Villa,25.00
+425,Ronald Araujo,26,Uruguay,FC Barcelona,25.00
+426,Samuele Ricci,24,Italy,AC Milan,25.00
+427,João Félix,26,Portugal,Al-Nassr FC,25.00
+428,Marco Carnesecchi,25,Italy,Atalanta BC,25.00
+429,Orkun Kökçü,25,Türkiye,Besiktas JK,25.00
+430,Douglas Luiz,27,Brazil,Nottingham Forest,25.00
+431,Joshua Zirkzee,24,Netherlands,Manchester United,25.00
+432,Quinten Timber,24,Netherlands,Olympique Marseille,25.00
+433,Mats Wieffer,26,Netherlands,Brighton & Hove Albion,25.00
+434,Jhon Lucumí,27,Colombia,Bologna FC 1909,25.00
+435,Vitaliy Mykolenko,26,Ukraine,Everton FC,25.00
+436,Pau Torres,29,Spain,Aston Villa,25.00
+437,Alexis Saelemaekers,26,Belgium,AC Milan,25.00
+438,Riccardo Orsolini,29,Italy,Bologna FC 1909,25.00
+439,Ritsu Doan,27,Japan,Eintracht Frankfurt,25.00
+440,Frank Anguissa,30,Cameroon,SSC Napoli,25.00
+441,Mikel Oyarzabal,28,Spain,Real Sociedad,25.00
+442,Noa Lang,26,Netherlands,SSC Napoli,25.00
+443,Denis Zakaria,29,Switzerland,AS Monaco,25.00
+444,Sander Berge,27,Norway,Fulham FC,25.00
+445,Tyler Adams,26,United States,AFC Bournemouth,25.00
+446,Donyell Malen,27,Netherlands,AS Roma,25.00
+447,Denzel Dumfries,29,Netherlands,Inter Milan,25.00
+448,Gianluca Scamacca,27,Italy,Atalanta BC,25.00
+449,Manuel Locatelli,28,Italy,Juventus FC,25.00
+450,Unai Simón,28,Spain,Athletic Bilbao,25.00
+451,Joachim Andersen,29,Denmark,Fulham FC,25.00
+452,João Palhinha,30,Portugal,Tottenham Hotspur,25.00
+453,Alex Iwobi,29,Nigeria,Fulham FC,25.00
+454,Patrik Schick,30,Czech Republic,Bayer 04 Leverkusen,25.00
+455,Rúben Neves,28,Portugal,Al-Hilal SFC,25.00
+456,Jack Grealish,30,England,Everton FC,25.00
+457,Mike Maignan,30,France,AC Milan,25.00
+458,Eliesse Ben Seghir,20,Morocco,Bayer 04 Leverkusen,24.00
+459,Conrad Harder,20,Denmark,RB Leipzig,24.00
+460,Luiz Henrique,25,Brazil,Zenit St. Petersburg,24.00
+461,Barış Alper Yılmaz,25,Türkiye,Galatasaray,24.00
+462,Nico González,27,Argentina,Atlético de Madrid,24.00
+463,Arthur Theate,25,Belgium,Eintracht Frankfurt,24.00
+464,Alejandro Grimaldo,30,Spain,Bayer 04 Leverkusen,24.00
+465,Pietro Comuzzo,20,Italy,ACF Fiorentina,23.00
+466,Gabri Veiga,23,Spain,FC Porto,23.00
+467,Luis Henrique,24,Brazil,Inter Milan,23.00
+468,Borja Sainz,24,Spain,FC Porto,23.00
+469,Jean-Clair Todibo,26,France,West Ham United,23.00
+470,James McAtee,23,England,Nottingham Forest,23.00
+471,Kenneth Taylor,23,Netherlands,SS Lazio,23.00
+472,Leroy Sané,30,Germany,Galatasaray,23.00
+473,Christian Kofane,19,Cameroon,Bayer 04 Leverkusen,22.00
+474,Eli Kroupi,19,France,AFC Bournemouth,22.00
+475,Stefanos Tzimas,20,Greece,Brighton & Hove Albion,22.00
+476,Tyrique George,20,England,Everton FC,22.00
+477,Franculino,21,Guinea-Bissau,FC Midtjylland,22.00
+478,Roger Fernandes,20,Portugal,Al-Ittihad Club,22.00
+479,Jack Hinshelwood,20,England,Brighton & Hove Albion,22.00
+480,Kees Smit,20,Netherlands,AZ Alkmaar,22.00
+481,Danilo,24,Brazil,Botafogo de Futebol e Regatas,22.00
+482,Wilson Odobert,21,France,Tottenham Hotspur,22.00
+483,Chemsdine Talbi,20,Morocco,Sunderland AFC,22.00
+484,Richard Ríos,25,Colombia,SL Benfica,22.00
+485,Johnny Cardoso,24,United States,Atlético de Madrid,22.00
+486,Tolu Arokodare,25,Nigeria,Wolverhampton Wanderers,22.00
+487,Simon Adingra,24,Cote d'Ivoire,Sunderland AFC,22.00
+488,Hákon Arnar Haraldsson,22,Iceland,LOSC Lille,22.00
+489,Odilon Kossounou,25,Cote d'Ivoire,Atalanta BC,22.00
+490,Keane Lewis-Potter,24,England,Brentford FC,22.00
+491,Kaio Jorge,24,Brazil,Cruzeiro Esporte Clube,22.00
+492,Daniel Svensson,23,Sweden,Borussia Dortmund,22.00
+493,Maxi Araújo,25,Uruguay,Sporting CP,22.00
+494,Chrislain Matsima,23,France,FC Augsburg,22.00
+495,Radu Drăgușin,24,Romania,Tottenham Hotspur,22.00
+496,Mika Biereth,22,Denmark,AS Monaco,22.00
+497,Troy Parrott,24,Ireland,AZ Alkmaar,22.00
+498,Maximilian Kilman,28,England,West Ham United,22.00
+499,Folarin Balogun,24,United States,AS Monaco,22.00
+500,Yuri Alberto,24,Brazil,Sport Club Corinthians Paulista,22.00
